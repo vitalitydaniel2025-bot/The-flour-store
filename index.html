@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Flour Store · Hamburguesería artesanal en Almagro</title>
+<meta name="description" content="Donde el pan importa tanto como la carne. Hamburguesería artesanal en Humahuaca 3853, Almagro. 4.4 ★ en Google.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Flour Store · Donde el pan importa tanto como la carne">
+<meta property="og:description" content="Medallones jugosos, pan propio y salsa de la casa en Almagro. 4.4 ★ en Google con más de 2.800 reseñas.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111111;--card:#1C1C1E;--gold:#E09F3E;--red:#D62828;--tx:#F3EDE4;--mut:#A8A29A;--warm:#2a1d12}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--tx);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.logo{font-family:'Oswald',Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.05}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.banner{background:var(--gold);color:#111;text-align:center;font-size:.72rem;font-weight:700;padding:6px 12px}
+nav{position:sticky;top:0;z-index:50;background:rgba(17,17,17,.92);backdrop-filter:blur(10px);border-bottom:1px solid #2a2a2c}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font-size:1.5rem;font-weight:700;color:var(--gold)}
+.links{display:flex;gap:26px;font-size:.92rem;font-weight:500}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:.95rem;padding:13px 24px;border-radius:6px;border:2px solid transparent;transition:transform .15s,background .15s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#b91f1f}
+.btn-line{border-color:var(--gold);color:var(--gold)}.btn-line:hover{background:var(--gold);color:#111}
+.nav .btn{padding:10px 18px;font-size:.85rem}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;background:var(--warm) url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,17,.94) 15%,rgba(17,17,17,.55) 70%,rgba(17,17,17,.4))}
+.hero .wrap{position:relative;padding-top:60px;padding-bottom:60px}
+.badge{display:inline-block;background:rgba(224,159,62,.15);border:1px solid var(--gold);color:var(--gold);font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:99px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.8rem,8vw,6rem);max-width:12ch;font-weight:700}
+.hero p{max-width:52ch;color:#ddd5c9;font-size:1.1rem;margin:22px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+section{padding:84px 0}
+.sec-title{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;margin-bottom:12px}
+.sec-sub{color:var(--mut);max-width:58ch;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--card);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #2b2b2e}
+.card .ph{aspect-ratio:4/3;background:var(--warm);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .bd{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.4rem}
+.card p{color:var(--mut);font-size:.9rem;flex:1}
+.price{font-family:'Oswald',sans-serif;font-size:1.6rem;color:var(--gold);font-weight:600}
+.card .btn{padding:10px;font-size:.85rem}
+.note{color:var(--mut);font-size:.8rem;margin-top:22px}
+.phil{background:var(--card)}
+.phil .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.phil img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:var(--warm)}
+.phil p{color:#cfc8bd;margin-bottom:16px}
+.phil strong{color:var(--gold)}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev blockquote{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:26px}
+.stars{color:var(--gold);letter-spacing:3px;margin-bottom:12px}
+.rev p{font-size:1rem;margin-bottom:16px}
+.rev cite{color:var(--mut);font-size:.85rem;font-style:normal}
+.loc{background:var(--card)}
+.loc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.loc ul{list-style:none;display:grid;gap:14px;margin:22px 0 28px}
+.loc li{color:#cfc8bd}
+.loc li b{display:block;color:var(--gold);font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-weight:500}
+.loc li a:hover{color:var(--gold)}
+.bg{border-radius:12px;min-height:320px;background:var(--warm) url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=80') center/cover}
+footer{padding:28px 0 100px;text-align:center;color:var(--mut);font-size:.82rem}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.fab svg{width:32px;height:32px;fill:#fff}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.rev{grid-template-columns:1fr}}
+@media(max-width:760px){.links,.nav .btn span{display:none}.phil .wrap,.loc .wrap{grid-template-columns:1fr;gap:32px}section{padding:60px 0}.hero{min-height:80vh}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.cta .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="banner">VERSIÓN DE MUESTRA — Lista para activar en el dominio oficial de The Flour Store</div>
+<nav><div class="wrap nav">
+<a href="#inicio" class="logo">The Flour Store</a>
+<div class="links"><a href="#carta">Especialidades</a><a href="#filosofia">Nuestra Filosofía</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a></div>
+<a class="btn btn-red" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Escribir <span>por WhatsApp</span></a>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="wrap">
+<span class="badge">★ 4.4 en Google (+2.800 reseñas) • Almagro</span>
+<h1>Donde el pan importa tanto como la carne</h1>
+<p>Medallones jugosos, pan horneado propio y salsa de la casa, en el corazón de Almagro.</p>
+<div class="cta">
+<a class="btn btn-red" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+<a class="btn btn-line" href="#carta">Ver Carta</a>
+</div>
+</div></header>
+
+<section id="carta"><div class="wrap">
+<h2 class="sec-title">Nuestras Especialidades</h2>
+<p class="sec-sub">Cuatro hamburguesas, hechas todos los días con el mismo cuidado.</p>
+<div class="grid">
+<article class="card"><div class="ph"><img loading="lazy" alt="Patty Melt Americana" src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=700&q=80" onerror="this.style.display='none'"></div><div class="bd"><h3>Patty Melt Americana</h3><p>Doble carne, cebolla morada, cheddar x5, lechuga, tomate, pepinos y salsa mil islas en pan de molde tostado.</p><div class="price">$26.800</div><a class="btn btn-line" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Consultar</a></div></article>
+<article class="card"><div class="ph"><img loading="lazy" alt="Patty Melt Bacon" src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=700&q=80" onerror="this.style.display='none'"></div><div class="bd"><h3>Patty Melt Bacon</h3><p>Doble carne, cebolla caramelizada, bacon crocante, cheddar x5 y salsa alioli.</p><div class="price">$27.300</div><a class="btn btn-line" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Consultar</a></div></article>
+<article class="card"><div class="ph"><img loading="lazy" alt="Smoked Brisket" src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=700&q=80" onerror="this.style.display='none'"></div><div class="bd"><h3>Smoked Brisket</h3><p>Tapa de asado ahumada, cebolla caramelizada, queso ahumado y alioli, con papas fritas.</p><div class="price">$28.500</div><a class="btn btn-line" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Consultar</a></div></article>
+<article class="card"><div class="ph"><img loading="lazy" alt="Custom Burger" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=700&q=80" onerror="this.style.display='none'"></div><div class="bd"><h3>Custom Burger</h3><p>Armá tu propia burger artesanal a medida, con papas fritas. Stock limitado por día.</p><div class="price">$29.000</div><a class="btn btn-line" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Consultar</a></div></article>
+</div>
+<p class="note">Precios de referencia en pesos argentinos. Consultá por WhatsApp para confirmar valores y disponibilidad.</p>
+</div></section>
+
+<section class="phil" id="filosofia"><div class="wrap">
+<img loading="lazy" alt="Hamburguesa con papas fritas" src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<div>
+<h2 class="sec-title">El pan primero</h2>
+<p>En The Flour Store la burger se arma desde el pan: <strong>brioche y pan de molde tostado</strong> que acompañan a la carne en lugar de taparla.</p>
+<p>Medallones jugosos, <strong>bacon crocante</strong>, cheddar fundido y una salsa de la casa que los clientes piden aparte. Cada día hay un stock limitado, para que todo salga fresco.</p>
+<a class="btn btn-red" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+</div></div></section>
+
+<section id="opiniones"><div class="wrap">
+<h2 class="sec-title">Lo que dicen en Google</h2>
+<p class="sec-sub">4.4 ★ sobre más de 2.800 reseñas.</p>
+<div class="rev">
+<blockquote><div class="stars" aria-label="5 estrellas">★★★★★</div><p>“Es sin lugar a dudas la MEJOR hamburguesa de Almagro. Y si pedís aparte bastones de Muzarella o Provolone… pfffff. Esa salsaaaaaa!!!”</p><cite>Cliente en Google</cite></blockquote>
+<blockquote><div class="stars" aria-label="5 estrellas">★★★★★</div><p>“La mejor hamburguesa que probé durante mi estadía en Buenos Aires; la carne estaba súper jugosa y tenía mucho sabor, me encantó.”</p><cite>Cliente en Google</cite></blockquote>
+<blockquote><div class="stars" aria-label="5 estrellas">★★★★★</div><p>“El cuarto y el patty melt estaban deliciosos y el personal no pudo ser más amable.”</p><cite>Cliente en Google</cite></blockquote>
+</div></div></section>
+
+<section class="loc" id="ubicacion"><div class="wrap">
+<div>
+<h2 class="sec-title">Dónde encontrarnos</h2>
+<ul>
+<li><b>Dirección</b>Humahuaca 3853, Almagro, CABA</li>
+<li><b>Horarios</b>Lunes a viernes y domingos: 18:00 a 00:00 hs<br>Sábados: 12:00 a 16:00 y 18:00 a 00:00 hs</li>
+<li><b>WhatsApp</b><a href="tel:+541164707500">+54 11 6470-7500</a></li>
+<li><b>Instagram</b><a href="https://instagram.com/theflourstore" target="_blank" rel="noopener">@theflourstore</a></li>
+</ul>
+<div class="cta">
+<a class="btn btn-red" href="https://maps.google.com/?q=Humahuaca+3853,+Almagro,+Buenos+Aires" target="_blank" rel="noopener">Abrir en Google Maps</a>
+<a class="btn btn-line" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+</div></div>
+<div class="bg" role="img" aria-label="Hamburguesa artesanal"></div>
+</div></section>
+
+<footer><div class="wrap">© The Flour Store · Humahuaca 3853, Almagro · Versión de muestra</div></footer>
+
+<a class="fab" href="https://wa.me/5491164707500?text=Hola!%20Quisiera%20hacer%20una%20consulta%20en%20The%20Flour%20Store" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8a13 13 0 0 0 6 1.5c7.200 0 13-5.700 13-12.800S23.200 3 16 3zm0 2.200c6 0 10.800 4.700 10.800 10.600S22 26.400 16 26.400c-1.900 0-3.800-.5-5.400-1.400l-.4-.2-4 1 1.100-3.900-.3-.4a10.400 10.400 0 0 1-1.600-5.700C5.400 9.900 10.100 5.200 16 5.200zm-4 5.100c-.3 0-.7.1-1 .5-.4.4-1.300 1.300-1.300 3.100s1.300 3.600 1.500 3.800c.2.300 2.600 4.100 6.400 5.600 3.200 1.200 3.800 1 4.500.9.700-.1 2.200-.9 2.500-1.800.3-.9.3-1.600.2-1.800-.1-.2-.4-.3-.8-.5s-2.200-1.100-2.500-1.200c-.4-.1-.6-.2-.9.200s-1 1.200-1.200 1.400c-.2.300-.4.300-.8.100-.4-.2-1.600-.6-3-1.900-1.100-1-1.900-2.200-2.100-2.600-.2-.4 0-.6.200-.8l.6-.7c.2-.2.200-.4.400-.6.100-.3.100-.5 0-.7l-1.100-2.700c-.3-.7-.6-.6-.9-.6z"/></svg></a>
+</body>
+</html>
